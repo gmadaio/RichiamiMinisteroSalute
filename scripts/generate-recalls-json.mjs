@@ -483,6 +483,8 @@ async function main() {
     <p>Preferiti, parole chiave monitorate, cache offline degli avvisi, tema e lingua scelta vengono salvati esclusivamente in locale sul dispositivo dell'utente e possono essere cancellati disinstallando l'app.</p>
     <h2>3. Connessioni di rete</h2>
     <p>Per aggiornare gli avvisi pubblici, l'app scarica un file JSON statico privo di tracciamento e consente all'utente di aprire facoltativamente i link ufficiali su salute.gov.it nel browser.</p>
+    <h2>4. Contatti</h2>
+    <p>giuseppe.madaio@gmail.com</p>
   </body>
 </html>
 `;
